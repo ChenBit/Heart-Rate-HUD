@@ -10,6 +10,12 @@
 
 A lightweight Windows desktop app that displays live heart rate and stress index as a floating, always-on-top overlay. It connects to Bluetooth Low Energy (BLE) heart-rate devices such as smart bracelets or chest straps and shows the data in a compact HUD window that can be dragged anywhere on screen.
 
+## If you want to see some future functions, visit:
+<a href="https://github.com/ChenBit/Heart-Rate-HUD_zh-CN/" target="_blank">Heart Rate HUD Chinese Version</a> to learn more about new features!
+
+Note: The author is a Chinese student, so the update of the English version will be a little bit later~ Sorry~
+
+
 ## Features
 
 - BLE device scanning and connection management
