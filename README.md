@@ -4,6 +4,7 @@
   <a href="README.md" style="display:inline-block; background-color:#1a73e8; color:#ffffff; padding:8px 22px; border-radius:30px; text-decoration:none; font-weight:500; margin:0 6px; border:1px solid #1a73e8;">🇬🇧 English</a>
 </div>
 
+---
 
 # Heart Rate HUD
 
