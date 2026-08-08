@@ -1,4 +1,9 @@
-[中文](README_zh.md)
+
+<div align="center">
+  <a href="README_zh.md" style="display:inline-block; background-color:#f0f2f5; color:#333333; padding:8px 22px; border-radius:30px; text-decoration:none; font-weight:500; margin:0 6px; border:1px solid #d0d7de;">🇨🇳 中文</a>
+  <a href="README.md" style="display:inline-block; background-color:#1a73e8; color:#ffffff; padding:8px 22px; border-radius:30px; text-decoration:none; font-weight:500; margin:0 6px; border:1px solid #1a73e8;">🇬🇧 English</a>
+</div>
+
 
 # Heart Rate HUD
 
