@@ -11,7 +11,7 @@
 
 <p style="color:#C70404">本项目已将中英文分开存储，简体中文的项目请访问：</p>
 
-<a href="https://github.com/ChenBit/Heart-Rate-HUD_zh-CN" target="_blank"心率抬头显示 简中</a>
+<a href="https://github.com/ChenBit/Heart-Rate-HUD_zh-CN" target="_blank">心率抬头显示 简中</a>
 
 ## 功能特性
 
