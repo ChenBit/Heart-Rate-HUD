@@ -32,7 +32,7 @@ class ConfigManager:
         },
         # Color settings
         "foreground_color": "#FFFFFF",
-        "background_color": "#00000000",
+        "background_color": "#00000001",
         # Border settings
         "border_width": 0,
         "border_color": "#b9b9b94a",
